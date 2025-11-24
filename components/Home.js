@@ -35,7 +35,7 @@ function Home() {
   );
 
 useEffect(() => {
-   fetch('http://localhost:3000/movies')
+   fetch('https://mymovies-backend-flax.vercel.app/movies')
      .then(response => response.json())
      .then(data => {
        const formatedData = data.movies.map(movie => {
